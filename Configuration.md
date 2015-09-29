@@ -2,7 +2,7 @@
 Configuration is located at `/etc/heinz/heinz.conf`
 
 # Entries
-* [endpoints]
+* [[endpoints]]
 * scripts
 * macros
 * groups
