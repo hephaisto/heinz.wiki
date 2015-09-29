@@ -6,5 +6,5 @@ Configuration is located at `/etc/heinz/heinz.conf`
 * [[scripts]]
 * [[macros]]
 * [[groups]]
-* wt_config - link to [[wt_config|web interface configuration]]
+* wt_config - link to [[web interface configuration|wt_config]]
 * [[logging]]
